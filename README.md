@@ -6,9 +6,12 @@ The **phase** meter of the Ward-Beck XTM: stereo phase correlation, -1 … +1, f
 
 | | |
 |---|---|
+| `web/` | the GUI: `phase-meter.ts` (the console's VU reprinted −1 … +1), `mxl-phase.ts` and `mxl-lissajous.ts` (the MXL housings), the phase LED row (`skins/wbs/phase-leds.ts`, painted by `runtime/phase-leds.ts`), the McCurdy phase window (`skins/mccurdy/phase-window.ts`), `phase.css`; and `dsp/phase-correlation.ts`, the JavaScript correlation when the WASM is not loaded |
 | `assembly/` | AssemblyScript, compiled with the rest of the meter DSP into one WebAssembly module (`public/meter-dsp.wasm`) by [XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca) (`npm run build:wasm`), where this repo is mounted as `Phase.WBSps.ca/`. One function per file. |
 
 The engine's shared parts (buffers, sample rate, calibration, `processBlock`) stay in the XTM's `assembly/core/`.
+
+The Tap's own per-flow correlation (`/api/mxl/rings`, `phase`) is computed inside its MXL ring meter (`apps/mxl`), in the same pass as the levels, so it stays there.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
 Copyright (c) 2016 Tony Kuzub. All rights reserved.
