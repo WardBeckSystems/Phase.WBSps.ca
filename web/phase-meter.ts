@@ -7,7 +7,7 @@
 import type { MeterArt } from '../../WebRouter/src';
 import { makePolar, makeArc, tickLine } from '../../src/views/xtm/lib/svg';
 import { R } from '../../src/views/xtm/layout/wbs-layout';
-import { VU_RED } from '../../src/views/xtm/faces/vu/vu-scale';
+import { VU_RED } from '../../VU.WBSps.ca/web/faces/vu-scale';
 import { isShown } from '../../src/modules/visible-loop';
 
 const NS = 'http://www.w3.org/2000/svg';

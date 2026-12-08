@@ -13,7 +13,7 @@
  */
 import { R } from '../../src/views/xtm/layout/wbs-layout';
 import { tickLine } from '../../src/views/xtm/lib/svg';
-import { VU_RED } from '../../src/views/xtm/faces/vu/vu-scale';
+import { VU_RED } from '../../VU.WBSps.ca/web/faces/vu-scale';
 import { mxlSquareGeom, MXL_FULL, widePolar, centreHousingBack, centreHousingFront, faceCentre } from '../../src/views/xtm/meter/mxl-square';
 import { mxlVariant, MXL_VARIANTS, mxlCosScale, type MxlVariant, type MxlCosScale } from '../../src/views/xtm/meter/mxl-variants';
 
