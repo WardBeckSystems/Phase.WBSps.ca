@@ -13,5 +13,7 @@ The engine's shared parts (buffers, sample rate, calibration, `processBlock`) st
 
 The Tap's own per-flow correlation (`/api/mxl/rings`, `phase`) is computed inside its MXL ring meter (`apps/mxl`), in the same pass as the levels, so it stays there.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
 Copyright (c) 2016 Tony Kuzub. All rights reserved.

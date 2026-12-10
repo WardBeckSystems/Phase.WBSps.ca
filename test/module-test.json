@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "loudness", "page": {"#visualizerStage .xtm-phase-needle": 1}}
+  ],
+  "api": [
+    {"path": "/api/mxl/rings", "keys": ["flows", "receivers"]}
+  ]
+}
